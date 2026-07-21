@@ -1,0 +1,116 @@
+user_id,timestamp,subreddit,body,post_title,comment_id
+Derptinn,1747658026.0,anime,"Good to know, thanks. I’ll just keep an eye out. Maybe when the new season drops they’ll get all three films onto CR.",,mt414bz
+Derptinn,1747657641.0,anime,Is that the one that they dubbed but only in a screeening in December?,,mt405kn
+Derptinn,1747619453.0,anime,Are all three movies dubbed? Even if I just have to watch it pirated?,,mt1y2qs
+Derptinn,1747618080.0,anime,"Im currently on volumes 7-8, so haven’t finished it, but the story really started to diverge by the end of 5-6. There were small changes before that, but fairly inconsequential, but by the end of 6, beginning of 7, the storyline has changed.",,mt1ugdf
+Derptinn,1747617118.0,anime,I bought the manga. Only manga I’ve literally ever considered reading. I just hated the ending so much and heard the manga did it differently. Great world building.,,mt1rwoy
+Derptinn,1747419304.0,thyroidcancer,"Feel free to hit me up. Just had a total thyroidectomy on Monday. Only got diagnosed a few weeks ago, so it’s all been an emotional whirlwind. All I can say is, the emotional toll before the surgery has been infinitely worse than anything related to the recovery. Recovery (at least for me) has been an absolute breeze. The worst thing about post surgery has just been adjusting to the reality that I have to take a pill for the rest of my life. But that’s a small price.",,mso0gcz
+Derptinn,1746744088.0,NintendoSwitch2,Huff the vent.,,mrbrslu
+Derptinn,1746490977.0,wheeloftime,It’s the prohatgonist,,mqswt95
+Derptinn,1746490800.0,oblivion,Just give me back spears. That’s all I ask.,,mqswanc
+Derptinn,1746389554.0,Marvel,IMO every one of them tells him to pound sand.,,mqlc9y5
+Derptinn,1746314590.0,PokemonScarletViolet,« I can fix him. »,,mqg9sqt
+Derptinn,1746067584.0,Animedubs,"Loved it, but hated how immediate the ending was. Excited for a second season.",,mpyevx3
+Derptinn,1746021467.0,NintendoSwitch2,"Fun fact, that red on gray does not pass WCAG accessibility guidelines.",,mpuae4e
+Derptinn,1744993151.0,nottheonion,"Yeah, now legalize it everywhere.",,mns4yeo
+Derptinn,1744731862.0,PTCGP,"I work in UX, specifically in design systems for a multi-product complex system, and we get a lot of pushback in general when introducing new patterns. A lot of conversations in product teams center around - « alright, we have this problem, what do we already have that can solve it? » so I’m confident that what they had here was a set of technical requirements in the form of steps, and they just slotted in existing patterns to solve for each of those technical requirements. So a) we have to have a button to instantiate the action, b) we have to have a screen that shows the result of the action, and we can’t use the pack opening animation because of the way it’s programmed. The promotional cards aren’t coded to be packs, because [reason xyz], and while we have a product request to the dev team to build single card packs as a reusable element, we have this promo need now and need some way to represent it. We can either use this dumb interstitial screen, or build a better screen that will ultimately get thrown away when the PR for single card packs is fulfilled. If we spend time building a new screen, that’s time we can’t use building higher priority items, so it wouldn’t get approved anyways. 
+
+Not saying I have any insider knowledge or that this is actually how they think, but just that I work in the same field and this is a mental framework that I could definitely see being employed. Again, not saying it’s the right thinking or justified or w/e, just talking through one potential business reality.",,mn910lp
+Derptinn,1744656909.0,HomeImprovement,"As someone with solid wood old home doors that needed one replaced, I assure you, it’s not easy or cheap to find a matching door of the same quality. If you’ve got it, refinish it.",,mn3w3qv
+Derptinn,1744413685.0,WoTshow,Yes.,,mmncfm3
+Derptinn,1744388077.0,WoTshow,"Its costuming. Everyone looks more natural/better. Could also be makeup, but the costumes definitely just feel like part of the characters this season, which makes everyone look more like part of the world and less like they’re cosplaying.",,mml2tcd
+Derptinn,1744138862.0,worldbuilding,I have a wiki I operate out of Notion. Big recommend. It basically acts like my personal Wikipedia.,,mm2zkuk
+Derptinn,1743776464.0,Animesuggest,Tower of God. Thank me later.,,mldmvt7
+Derptinn,1743679621.0,PTCGP,It being a random chance is so stupid.,,ml6l96j
+Derptinn,1743630589.0,UXDesign,"I used to get cold calls from recruiters all the time. That’s how I got two of my most high profile jobs, including a fortune 100 and a fortune 25. There’s nothing inherently suspicious about a cold call from a recruiter.",,ml3jtud
+Derptinn,1743211551.0,marvelsnapcomp,What’s your list for the Thena/Havok?,,mkadgma
+Derptinn,1742231931.0,FigmaDesign,"Having to reach over to the left to pause in the mini player doesn’t seem ideal. I’d look at swapping or rearranging, or just adding a play button to the button group. Or, since you have an overlay on the bottom, just retain the control bar on the bottom below where lyrics are visible.",,miahdx3
+Derptinn,1742052507.0,gaming,"I remember being shocked when I played one of the resistance games back in the day and seeing a pop up that basically said you’re doing too good, we’ve increased the difficulty.",,mhxmd8w
+Derptinn,1741377636.0,MarvelSnap,I can confirm they do not.,,mgkfodr
+Derptinn,1741377324.0,MarvelSnap,I wonder if they’ll give us that compensation that SHOULD’VE been the Eson mission.,,mgkelxc
+Derptinn,1741279036.0,MarvelSnapDecks,Who would you swap Alioth for?,,mgcqkmp
+Derptinn,1741126929.0,MarvelSnap,She just joined - thanks!,,mg1jr0r
+Derptinn,1741126497.0,MarvelSnap,"My wife is active, wants a new guild, and hits 4k easily every week. But she’s pre-infinite.",,mg1i9qu
+Derptinn,1741124633.0,MarvelSnap,Same happened to me.,,mg1bm8h
+Derptinn,1740793821.0,selfpublish,“Based by the viral web series”,,mfd0y1v
+Derptinn,1740791504.0,MarvelSnapDecks,"Is there a non us-agent, non cass nova, not man-thing version of an Ajax deck?",,mfcu6y4
+Derptinn,1740770029.0,FigmaDesign,"It’s not hard, just a little tedious. Just set each element in its own auto layout with its own offset from the base, and then set each side as a big vertical auto layout. Then just do a horizontal between the two sides and the circle, and give them negative spacing between elements.",,mfauopd
+Derptinn,1740274207.0,AtlantaUnited,Maybe I’m misunderstanding - this is my first IRL game - why are we booing Guzan anytime he gets the ball?,,me9nvy1
+Derptinn,1740179817.0,AtlantaUnited,What would we do when they start breaking things down? Is that when we go in?,,me2sskf
+Derptinn,1740178606.0,AtlantaUnited,"I’m coming with my wife, my mother, and her significant other. Would you all recommend we go at or around 3 for the outdoor tailgating events? Or would it be better to get there around 6 when the gates open?",,me2ozn6
+Derptinn,1740170486.0,u_Astra_Megan,"Wishlisted, looks neat.",,me1x8hd
+Derptinn,1740091843.0,FigmaDesign,"Another note - on your tickets page, you have one highlighted that indicates that it’s showing tonight. Why is it on the bottom? There’s no day/time information on any of the tickets, so as a user I have no association for how the tickets are being sorted. Are they by how soon it’s showing? If so, why isn’t that one up top? I recommend adding a little bit more grounding info on that screen.",,mdw0msa
+Derptinn,1740091450.0,FigmaDesign,"A couple things - your apply filters button should be sticky. When it’s at the bottom, someone can get confused about how to back out. There’s also no exit or cancel or anything so I was like, how do I leave? Also, you’ve got some layering issues on your Home Screen. When you scroll, the marqueed movie list overlaps on top of your main nav, but the section below it goes below the nav.",,mdvzax9
+Derptinn,1740062244.0,MarvelSnap,The Spider-Man + viper on a void is a LOT of fun. Gotta try that.,,mdt2z35
+Derptinn,1740062125.0,MarvelSnap,"My wife is a lower CL, 1500 or so, and her conquests can take minutes regularly. I think lower cl just don’t play or something. I’m 8k and never ever have to wait, regardless of time, more than maybe 30 seconds.",,mdt2ln3
+Derptinn,1739976800.0,FigmaDesign,"If you’re instance swapping, no, I don’t believe it is possible.",,mdmeik5
+Derptinn,1739973979.0,FigmaDesign,"Unless they’re not actually making updates to the instance and just placing it. If they aren’t overwriting, they should be able to update and inherit the new children.",,mdm5t4z
+Derptinn,1739973919.0,FigmaDesign,"You can swap each child instance in the master component with a button, but it will essentially break all existing instances of the component. They’ll basically not respond to new updates unless they reset all changes.",,mdm5mtm
+Derptinn,1739928895.0,pokemon,"Still have it. It’s barely holding together, I played it so much as a kid.",,mdjeh0b
+Derptinn,1739910952.0,MarvelSnap,"Ah, I see what you’re saying. Thanks for breaking it down!",,mdhraqu
+Derptinn,1739910285.0,MarvelSnap,Can you explain what you mean in regards to getting extra tokens? I don’t think the free series 3 cards per season was a thing last time I was pre-3 complete. How can I get tokens out of this?,,mdhowj0
+Derptinn,1739909785.0,MarvelSnap,"Thanks, so like when I was pre-3 complete, I’ll have those in my ladder until I’m complete again, then it’s back to normal, yeah?",,mdhn2tl
+Derptinn,1739909171.0,MarvelSnap,"I’ve been series 3 complete for like a year, so I don’t recall how this drop is going to work - I am missing 7 of the cards dropping from 4 to 3. Does that mean I’ll start getting series 3 cards in ladder caches?",,mdhkuuj
+Derptinn,1739852202.0,logodesign,"If you’re worried about contrast on a dark background, online the design in a lighter color. Either a matching gray or a white outline. Look at how stickers work. The design will work fine on a dark colored background.",,mddk6k6
+Derptinn,1739799189.0,pokemon,I would kill for more conquest.,,md8tklp
+Derptinn,1739798815.0,CaptainAmerica,I just feel like Steve rogers would prefer American made denim.,,md8slw5
+Derptinn,1739559199.0,technology,Bye Felicia,,mcrxjny
+Derptinn,1739499237.0,marvelsnapcomp,"This is interesting. For me, Doom was an auto lose deck, and Surtur I usually ended up winning. Or at least won more often than lost. Just goes to show how different individual players are.",,mcnvrl3
+Derptinn,1739458059.0,PTCGP,"I would love for this to be like, a hidden storyline. That happens over a series of packs before ultimately revealing an actual missing no secret full art card.",,mck1m5d
+Derptinn,1739409376.0,mathmemes,"48+2=50, +25=75. Or 40+20 =60, +8+7 (which itself is 8+2=10+5=15) =15, =75.",,mch1cll
+Derptinn,1738882636.0,marvelsnapcomp,Replacement for Ravonna and US Agent? Don’t have either.,,mbdp66k
+Derptinn,1738191966.0,FigmaDesign,"Not quite. There are quite a lot of plugins out there that do what you were thinking. What I’d want is to be able to, say, give a plugin a group of variables (associated with page or surface levels) and a group of background/border/text variables, and have it outline what foreground colors are AA/AAA on which background colors. Like, color X can be AAA on bg A and B, and AA on bg C. It would go a long way towards variable documentation.",,m9wuovb
+Derptinn,1738026656.0,MarvelSnap,Happy birthday Dave!,,m9k3oiu
+Derptinn,1738015887.0,FigmaDesign,A plugin that will take your page and surface variables and output appropriate AA/AAA layer pairings.,,m9j56oh
+Derptinn,1738007289.0,suggestmeabook,Memoirs of a Sleepwalker.,,m9iakwz
+Derptinn,1738003000.0,writers,"It was a Tuesday, when Allen died.",,m9hv785
+Derptinn,1737990044.0,marvelsnapcomp,"I’ve seen it go both ways with Dracula + Bullseye. Sometimes it easily hits a good Apoc, sometimes it hits a swarm.",,m9glg0l
+Derptinn,1737911716.0,Marvel,Miles.,,m9amhhz
+Derptinn,1737776125.0,Animesuggest,Came to say Mashle to a T.,,m919wun
+Derptinn,1737742305.0,writers,"“The man tried to deflect the blade with his own, and managed to shift its trajectory from his chest to his shoulder, where it stuck.”",,m8y8vrz
+Derptinn,1737720972.0,marvelsnapcomp,I just beat a bullseye swarm deck in gold conquest over like 5 rounds using an iron patriot Dino deck (don’t have Hand). Red Guardian helped turn off Dracula &amp; Morbius. Other than that it was just luck I guess.,,m8wcfgf
+Derptinn,1737672937.0,pokemon,"Original purple gameboy color and pokemon red. I also owned the original red gameboy. I can’t remember if I got pokemon before I got my gbc, but I did spend the majority of my pokemon time on the gbc rather than the gb.",,m8t8jwg
+Derptinn,1737557356.0,IndieDev,Only one solution: MC has to be even cuter.,,m8jkkdi
+Derptinn,1737510864.0,SteamDeck,(anchovies),,m8go3jn
+Derptinn,1737494512.0,Atlanta,Came here to post this same thing.,,m8f5nsq
+Derptinn,1737409053.0,videogames,"Sort of a non official sequel. Same general gameplay, different but still great story. Has an isekai tilt that the originals don’t. I loved them growing up. 
+
+[Here’s the Wikipedia page.](https://en.m.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance)",,m88hsfc
+Derptinn,1737386421.0,MarvelSnapDecks,You could include nightcrawler to introduce some rng to the red guardian. Then just move him when you make your play.,,m866sm2
+Derptinn,1737348516.0,videogames,Final fantasy tactics advanced 1-2,,m842bvy
+Derptinn,1737325414.0,woodworking,I might need it.,,m826ygl
+Derptinn,1737269113.0,MarvelSnap,Anyone know how to get a refund on the season pass if snap isn’t showing up in my Apple Store subscriptions area anymore? Is the only option a charge back?,,m7xzfw3
+Derptinn,1737267823.0,MarvelSnap,The whole app. All of Marvel Snap is gone in the US.,,m7xwui2
+Derptinn,1737216939.0,interesting,"Daym, that is a sweet Earth (you might say)",,m7tkcyo
+Derptinn,1737070211.0,MarvelSnap,"I completely agree. I played a lot of Scream when she first released, and between the nerf to Juggs ability and this, it feels like they actively WANT Scream to fail. I just couldn't consistently output good power, and too often even with disruption it still wasn't enough to beat big stat sticks. Too many decks just didn't care.",,m7jfbqv
+Derptinn,1737067305.0,worldbuilding,"I feel like finding a proxy town is a good idea - what city or town have you been to that feels about right? Start there, and then build on top of it. Are there unique features of the fictional town that set it apart? Was there a specific industry that was prevalent during its founding that helped shape the town? Is it built on a mountain, lake, or river? Etc.",,m7j6bi4
+Derptinn,1737054659.0,MarvelSnapDecks,"Power output is definitely one of the deck’s problems. I can typically go large in one lane, but the second lane can often not go as tall as I need to win. I don’t have several of the cards listed, but iron man is a solid potential. I could use hope to get extra energy for iron man, and mystique on 6. That’s a good idea. The question is who to remove for those two.",,m7hyz30
+Derptinn,1737054315.0,MarvelSnapDecks,"When I get Wiccan from spotlight, he’ll definitely go in. I added vision and took out collector.",,m7hxswo
+Derptinn,1737052667.0,MarvelSnapDecks,"Do you have any suggestions for a replacement for Magik (besides Galacta, don’t have her)?",,m7hs13g
+Derptinn,1737052358.0,MarvelSnapDecks,Ah. Don’t have her either. 🥲,,m7hqyct
+Derptinn,1737050257.0,MarvelSnapDecks,"Shuri I use when I get a decent sized kitty, who I then Frigga to get double large kitty. Magik helps give an extra turn once I have double kitties, to bounce them off of Elsa buffs. I don’t have Galactus. As far as changes, I’ve just taken out Collector and Dazzler. I’m usually only able to fill 2 lanes so dazzler is max 2/6, and collector doesn’t typically get that many chances to boost too, so I swapped in Vision for a good Shuri target, and Legion for potential location shenanigans. Though I’m thinking I should swap Legion for some sort of tech, like Shang. The deck doesn’t respond well to big stat sticks.",,m7hjl34
+Derptinn,1736967474.0,WoTshow,I absolutely love Dichen Lachman and would be thrilled to see her in WoT.,,m7bfzyo
+Derptinn,1736877497.0,MarvelSnap,"All new cards start in either series 4 or 5, usually 5. So series 3 are typically older cards but that doesn’t mean they’re not great, or staples of deck archetypes. Venom for example is a pretty necessary part of destroy decks. Cards « are supppsed to » drop in series after awhile, but SD hasn’t been great about following through on that. Card acquisition changes are supposedly happening in the next quarter due to user complaints.",,m74t6a3
+Derptinn,1736877228.0,MarvelSnap,"Just Google « marvel snap cards by series » snap.fan should have a list of each series. Series 1-2 you get by default for playing. Then you acquire series 3 until you’re complete. Only current way to get 4-5 is spotlights or shop. 
+
+Ultron is series 3 I believe, and there’s decks built around him. You can google ultron patriot decks.",,m74s83e
+Derptinn,1736876836.0,MarvelSnap,"Every 9 you’re guaranteed 4, so 9 (4), 18 (4), 27 (0), seems a little off, you only have 3 slots left to pickup 4 more cards, unless I’m misunderstanding something.",,m74quvb
+Derptinn,1736876355.0,MarvelSnap,"I am returning, 7k, and I have neither. Saving up. 💪🏽",,m74p6n9
+Derptinn,1736873267.0,MarvelSnap,"Once you hit CL500 you get access to the shop. Venom, Knull, and Symbiote Spider-Man are the main symbiotes in the game currently, all of which are series 3 or above cards. Your 3 ways to get access to those cards are through the shop (cards rotate out 3 times a day, randomly, of the cards you don’t already have), the ladder will give you access to venom randomly upon opening a series 3 cache, or if one of the cards you want appears as part of a spotlight cache. Those swap every week and are announced in advance by about a month or so. For shop cards, you’ll need tokens, obtained a few ways but you’ll get them by climbing the ladder or buying variants in the shop, things like that. You also get 1 free series 3 card per season if you’re not series 3 complete. 
+
+Long story short it will not be a quick process to obtain the specific cards you’re looking for. 
+
+Hope this helps!",,m74elz3
+Derptinn,1736834122.0,MarvelSnap,She’s great with Wong plus a couple small cards. Huge gains.,,m7220mc
+Derptinn,1736796770.0,podcasting,Focusrite has a cheap little single input interface that can get discounted into that price range if you watch for a sale. The vocaster.,,m6yyc7j
+Derptinn,1736771149.0,woodworking,"That was an informative video, thanks! My situation is a bit unique though. I need to scribe to be flush with each side wall, yes, but my concern is, how do I ensure that my front face trim of my bookcase is flush with the wall of the rest of the room? The space I want to build in basically has an alcove for 1/4th of the wall, and then the rest of the wall is one long wall. So that video makes sense to me as it relates to the two side walls of the recessed alcove, which would be the X axis if we’re talking modeling, my concern comes with the point where the side wall of the alcove connects with the front wall of the rest of the wall, which would be the X axis. I hope that makes sense.",,m6wro64
+Derptinn,1736735863.0,Animesuggest,"Eminence in shadow fits this in a weird way. He doesn’t want to be a protagonist, he’s desperate to be a background character.",,m6uvt4y
+Derptinn,1736723489.0,woodworking,"I have a table saw, miter saw, a finish nailer, router, hand sander… lack of tools isn’t necessarily what intimidates me. I think the biggest worry I have is about trying to get the whole thing to look flush with the existing wall. Old house, uneven walls. So far I’ve done a bench, slat wall, end table, and some coasters, haven’t done anything integrated into the wall like that, but my bedroom has a perfect alcove (perfect aside from the uneven walls).",,m6tuizx
+Derptinn,1736723088.0,woodworking,I want to do a built in bookcase in my bedroom but this is my exact fear as well. I’ve never done something of that scale.,,m6tt9fr
+Derptinn,1736630384.0,likeus,This is me trying to build anything.,,m6mzq37
+Derptinn,1736532468.0,MarvelSnapDecks,"Started playing Shuri - nimrod - Arnim today just to see what it’s like and I’m getting absolutely crushed. EVERYONE has a counter for it, or I don’t draw the combos in a useful order, or it just simply doesn’t output enough power. I won 1 game out of maybe 10. 
+
+List is currently:
+Nova, Agony, Carnage, Hulkbuster, Magik, Venom, Deathlok, Shuri, Absorbing Man, Nimrod, Zola, Destroyer. 
+
+I don’t have X-23, CL~7500. Any advice?",,m6fv00m
